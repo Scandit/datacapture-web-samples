@@ -48,8 +48,8 @@
   },
   "dependencies": {
     "@preact/signals": "~1.2.3",
-    "@scandit/web-datacapture-barcode": "8.7.2",
-    "@scandit/web-datacapture-core": "8.7.2"
+    "@scandit/web-datacapture-barcode": "8.7.3",
+    "@scandit/web-datacapture-core": "8.7.3"
   },
   "packageManager": "pnpm@11.18.0"
 }
