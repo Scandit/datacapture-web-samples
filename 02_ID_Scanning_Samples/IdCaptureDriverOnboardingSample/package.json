@@ -15,8 +15,8 @@
     "format": "biome format ."
   },
   "dependencies": {
-    "@scandit/web-datacapture-core": "8.7.3",
-    "@scandit/web-datacapture-id": "8.7.3"
+    "@scandit/web-datacapture-core": "8.7.4",
+    "@scandit/web-datacapture-id": "8.7.4"
   },
   "devDependencies": {
     "@biomejs/biome": "2.5.6",

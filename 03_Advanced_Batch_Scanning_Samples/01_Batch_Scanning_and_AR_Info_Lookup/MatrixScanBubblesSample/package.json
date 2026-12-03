@@ -14,8 +14,8 @@
     "lint": "eslint --fix ."
   },
   "dependencies": {
-    "@scandit/web-datacapture-barcode": "8.7.3",
-    "@scandit/web-datacapture-core": "8.7.3",
+    "@scandit/web-datacapture-barcode": "8.7.4",
+    "@scandit/web-datacapture-core": "8.7.4",
     "lit": "^2.8.0"
   },
   "devDependencies": {
